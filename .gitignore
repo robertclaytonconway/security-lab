@@ -1,0 +1,21 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Secrets and credentials
+.env
+.env.*
+*.key
+*.pem
+credentials*
+secrets*
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
